@@ -1,0 +1,159 @@
+===========================================
+INSTALASI SISTEM RESERVASI HOTEL
+===========================================
+
+SELAMAT DATANG! 
+Berikut adalah panduan lengkap untuk menginstal sistem reservasi hotel.
+
+===========================================
+PERSIAPAN SEBELUM INSTALASI
+===========================================
+
+1. Pastikan server web sudah terinstall:
+   - XAMPP (Windows) - Download dari https://www.apachefriends.org/
+   - WAMP (Windows) - Download dari https://www.wampserver.com/
+   - LAMP (Linux) - Install via package manager
+
+2. Pastikan ekstensi PHP sudah aktif:
+   - PDO MySQL
+   - MySQLi (opsional)
+   - Session support
+
+3. Pastikan MySQL/MariaDB berjalan dengan baik
+
+===========================================
+LANGKAH INSTALASI
+===========================================
+
+CARA 1: INSTALASI OTOMATIS (RECOMMENDED)
+===========================================
+
+1. Upload semua file ke folder web server
+   Contoh: C:\xampp\htdocs\reservasi_hotel\
+
+2. Buka browser dan akses:
+   http://localhost/reservasi_hotel/install.php
+
+3. Ikuti langkah-langkah instalasi:
+   Step 1: Konfigurasi database
+   Step 2: Membuat struktur database
+   Step 3: Instalasi selesai
+
+4. Setelah selesai, hapus file install.php untuk keamanan
+
+CARA 2: INSTALASI MANUAL
+===========================================
+
+1. Buat database baru di MySQL:
+   - Buka phpMyAdmin: http://localhost/phpmyadmin
+   - Buat database baru dengan nama: reservasi_hotel
+   - Import file database.sql
+
+2. Edit file config/database.php:
+   - Sesuaikan host, username, password
+   - Pastikan nama database benar
+
+3. Akses website:
+   http://localhost/reservasi_hotel/
+
+===========================================
+INFORMASI LOGIN DEFAULT
+===========================================
+
+ADMIN:
+Username: admin
+Password: password
+
+PELANGGAN:
+- Register akun baru melalui halaman register
+- Atau buat manual di database
+
+===========================================
+STRUKTUR FOLDER
+===========================================
+
+reservasi_hotel/
+├── config/              # Konfigurasi database
+├── includes/            # File include (header, footer, auth)
+├── admin/               # Panel admin
+├── index.php            # Halaman utama
+├── login.php            # Halaman login
+├── register.php         # Halaman registrasi
+├── kamar.php            # Daftar kamar
+├── reservasi.php        # Form reservasi
+├── pembayaran.php       # Form pembayaran
+├── profile.php          # Profile user
+├── logout.php           # Logout
+├── install.php          # File instalasi (hapus setelah selesai)
+├── database.sql         # Struktur database
+├── .htaccess            # Konfigurasi Apache
+├── README.md            # Dokumentasi lengkap
+└── INSTALL.txt          # File ini
+
+===========================================
+TROUBLESHOOTING
+===========================================
+
+MASALAH: Database connection error
+SOLUSI: 
+- Periksa konfigurasi database
+- Pastikan MySQL service berjalan
+- Cek username dan password
+
+MASALAH: Page not found
+SOLUSI:
+- Pastikan file .htaccess ada
+- Cek permission folder
+- Restart Apache server
+
+MASALAH: Session error
+SOLUSI:
+- Pastikan folder memiliki permission write
+- Cek PHP session configuration
+- Restart web server
+
+MASALAH: Permission denied
+SOLUSI:
+- Set permission folder 755
+- Set permission file 644
+- Pastikan user web server memiliki akses
+
+===========================================
+KEAMANAN
+===========================================
+
+SETELAH INSTALASI:
+1. Hapus file install.php
+2. Hapus file database.sql
+3. Hapus file INSTALL.txt
+4. Ganti password admin default
+5. Backup database secara berkala
+
+===========================================
+SUPPORT
+===========================================
+
+Jika mengalami masalah:
+1. Baca dokumentasi di README.md
+2. Periksa error log web server
+3. Pastikan semua requirement terpenuhi
+4. Cek versi PHP dan MySQL
+
+===========================================
+VERSI SISTEM
+===========================================
+
+Sistem Reservasi Hotel v1.0
+- PHP 7.4+
+- MySQL 5.7+
+- Bootstrap 5
+- Responsive Design
+
+===========================================
+SELAMAT MENGGUNAKAN!
+===========================================
+
+Sistem ini dibuat dengan sepenuh hati untuk memudahkan
+manajemen reservasi hotel Anda.
+
+© 2024 Hotel Reservasi System
